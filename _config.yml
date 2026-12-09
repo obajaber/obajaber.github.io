@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Osama Bajaber"
 title_separator          : "-"
 name                     : &name "Osama"
-description              : &description "CS PhD at Virginia Tech"
+description              : &description "Research Scientist @ Meta"
 url                      : https://obajaber.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "obajaber/obajaber.github.io"
@@ -82,8 +82,8 @@ yandex_site_verification :
 author:
   name             : "Osama Bajaber"
   avatar           : "profile.jpg"
-  bio              : "CS PhD at Virginia Tech"
-  location         : "Blacksburg, VA"
+  bio              : "Research Scientist @ Meta"
+  location         : 
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=AQiKwaUAAAAJ&hl=en"
